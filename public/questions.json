@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "categorie": "Formule 1",
+    "libelle": "Quel pilote a remporté le plus grand nombre de championnats du monde de Formule 1 ?",
+    "options": ["Ayrton Senna", "Michael Schumacher", "Lewis Hamilton", "Sebastian Vettel"],
+    "bonne_reponse": "Lewis Hamilton"
+  },
+  {
+    "id": 2,
+    "categorie": "Formule 1",
+    "libelle": "Sur quel circuit se déroule le Grand Prix de Monaco ?",
+    "options": ["Circuit de la Sarthe", "Circuit de Monte-Carlo", "Circuit de Spa", "Autodromo Nazionale Monza"],
+    "bonne_reponse": "Circuit de Monte-Carlo"
+  },
+  {
+    "id": 3,
+    "categorie": "MotoGP",
+    "libelle": "Quel pilote MotoGP est surnommé 'Il Dottore' ?",
+    "options": ["Marc Márquez", "Valentino Rossi", "Jorge Lorenzo", "Dani Pedrosa"],
+    "bonne_reponse": "Valentino Rossi"
+  },
+  {
+    "id": 4,
+    "categorie": "MotoGP",
+    "libelle": "Combien de cylindres possède une moto de catégorie MotoGP ?",
+    "options": ["2 cylindres", "3 cylindres", "4 cylindres", "6 cylindres"],
+    "bonne_reponse": "4 cylindres"
+  },
+  {
+    "id": 5,
+    "categorie": "NBA",
+    "libelle": "Quelle équipe NBA a remporté le plus de championnats dans l'histoire de la ligue ?",
+    "options": ["Los Angeles Lakers", "Chicago Bulls", "Boston Celtics", "Golden State Warriors"],
+    "bonne_reponse": "Boston Celtics"
+  },
+  {
+    "id": 6,
+    "categorie": "NBA",
+    "libelle": "Quel joueur détient le record du plus grand nombre de points marqués en carrière NBA ?",
+    "options": ["Michael Jordan", "Kobe Bryant", "LeBron James", "Kareem Abdul-Jabbar"],
+    "bonne_reponse": "LeBron James"
+  },
+  {
+    "id": 7,
+    "categorie": "NBA",
+    "libelle": "Quelle est la hauteur officielle d'un panier de basketball en NBA ?",
+    "options": ["2,80 m", "3,05 m", "3,20 m", "3,50 m"],
+    "bonne_reponse": "3,05 m"
+  },
+  {
+    "id": 8,
+    "categorie": "Manga / Anime",
+    "libelle": "Quel est le nom du protagoniste principal du manga 'Naruto' ?",
+    "options": ["Sasuke Uchiha", "Naruto Uzumaki", "Kakashi Hatake", "Itachi Uchiha"],
+    "bonne_reponse": "Naruto Uzumaki"
+  },
+  {
+    "id": 9,
+    "categorie": "Manga / Anime",
+    "libelle": "Dans quel studio d'animation 'Mon Voisin Totoro' a-t-il été produit ?",
+    "options": ["Toei Animation", "Bones", "Studio Ghibli", "Madhouse"],
+    "bonne_reponse": "Studio Ghibli"
+  },
+  {
+    "id": 10,
+    "categorie": "Manga / Anime",
+    "libelle": "Quel mangaka est l'auteur de 'Dragon Ball' ?",
+    "options": ["Eiichiro Oda", "Masashi Kishimoto", "Akira Toriyama", "Hajime Isayama"],
+    "bonne_reponse": "Akira Toriyama"
+  }
+]

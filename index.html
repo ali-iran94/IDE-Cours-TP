@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PolyQuiz – Plateforme Interactive</title>
+
+    <!--
+      Chargement des polices Google Fonts :
+      - "Syne"       → utilisée pour les titres et boutons (gras, moderne)
+      - "Space Mono" → utilisée pour les labels, badges et textes techniques
+      Ces deux polices donnent à l'app son identité visuelle dark/tech.
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+    <style>
+      /* Reset CSS global : supprime les marges/paddings par défaut du navigateur */
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+      /* Couleur de fond globale noire + police par défaut */
+      body { background: #0a0a0f; color: #f0f0f0; font-family: 'Space Mono', monospace; }
+    </style>
+  </head>
+  <body>
+    <!--
+      Point d'ancrage React : c'est ici que toute l'application React sera injectée.
+      React remplace le contenu de cette div par les composants JSX.
+    -->
+    <div id="root"></div>
+
+    <!-- Point d'entrée JavaScript : Vite compile src/main.jsx et l'injecte ici -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
